@@ -1,3 +1,0 @@
-Recent Patches
-
-N/A
